@@ -7,10 +7,14 @@
 </head>
 <body>
     <script>
-        let name = prompt("Enter Username");
+        let fullName = prompt("Enter Username");
 
+        let name =  "@" + fullName + fullName.length;
+
+        document.write(name);
         // document.write(`@${name}${name.length}`);
-        document.write("@",name,name.length);
+        // document.write("@",name,name.length);
+
     </script>
 </body>
 </html>
