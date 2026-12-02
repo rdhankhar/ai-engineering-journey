@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+    </head>
+    <body>
+        <script>
+        // let str = "Rahul\nDhankhar";
+        // let str = "Rahul\tDhankhar";
+        
+        // document.write(str , "<br>");
+        // document.write(str.length);
+
+        // String template literal
+
+        let str = {
+            "item" : "pen",
+            "price" : 10
+        }
+
+        document.write("Price of ", str["item"], " is ", str["price"], "<br>");
+        let output = (`Price of ${str["item"]} is ${str["price"]}`);
+
+        let sum = `Sum of 2 and 5 is ${2+5}`;
+
+        document.write(sum , "<br>");
+        document.write(output);
+        </script>
+    </body>
+</html>
