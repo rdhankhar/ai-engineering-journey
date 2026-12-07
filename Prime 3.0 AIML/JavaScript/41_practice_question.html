@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // let marks = [78,89,93,99,85,67,97];
+
+        // let newMarks = marks.filter((val) => {
+        //     return val > 90;
+        // })
+        // document.write(newMarks);
+
+        // factorial
+
+        // var num = prompt("Enter a number");
+        // let arr = [];
+        // let val = 1;
+        // for(let i = 0 ; i < num  ; i++){
+        //     arr[i] = val;
+        //     val++;
+        // }
+        // const newArr = arr.reduce((prev,curr)=>{
+        //     return prev + curr;
+        // })
+        // document.write(newArr);
+
+        // fibonacci series
+
+        var num = prompt("Enter a number");
+        let arr = [];
+        let val = 1;
+        for(let i = 0 ; i < num  ; i++){
+            arr[i] = val;
+            val++;
+        }
+        const newArr = arr.reduce((prev,curr)=>{
+            return prev * curr;
+        })
+        document.write(newArr);
+
+    </script>
+</body>
+</html>
