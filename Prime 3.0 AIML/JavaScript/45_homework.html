@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DOM Tree Example</title>
+</head>
+<body>
+
+    <h2>DOM Tree Example</h2>
+
+    <div id="parent">
+        <img src="https://placehold.co/100x80?text=Image+1" alt="Image 1">
+        <img src="https://placehold.co/100x80?text=Image+2" alt="Image 2">
+        <h1>Hello World</h1>
+    </div>
+
+    <script>
+        let body = document.body;
+        let div = body.children[1];
+
+        let first = div.firstChild;
+        let last = div.lastChild;
+
+        let firstElement = div.firstElementChild;
+        let lastElement = div.lastElementChild;
+
+        let child0 = div.children[0];
+        let child1 = div.children[1];
+        let child2 = div.children[2];
+
+        console.log("Body:", body);
+        console.log("Div:", div);
+
+        console.log("First Child:", first);
+        console.log("Last Child:", last);
+
+        console.log("First Element:", firstElement);
+        console.log("Last Element:", lastElement);
+
+        console.log("Child 0:", child0);
+        console.log("Child 1:", child1);
+        console.log("Child 2:", child2);
+    </script>
+
+</body>
+</html>
