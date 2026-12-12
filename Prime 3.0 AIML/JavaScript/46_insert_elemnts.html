@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DOM Insertion Methods</title>
+</head>
+<body>
+
+    <div id="container">
+        <p id="para">Existing Paragraph</p>
+    </div>
+
+    <script>
+        let container = document.getElementById("container");
+        let para = document.getElementById("para");
+
+        let first = document.createElement("h2");
+        first.innerText = "Prepend Element";
+        container.prepend(first);
+
+        let second = document.createElement("h3");
+        second.innerText = "Before Element";
+        para.before(second);
+
+        let third = document.createElement("h4");
+        third.innerText = "After Element";
+        para.after(third);
+
+    </script>
+
+</body>
+</html>
