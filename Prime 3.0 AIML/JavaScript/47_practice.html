@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DOM Practice</title>
+</head>
+<body>
+
+<script>
+    let heading = document.createElement("h2");
+    heading.innerHTML = "Hello JavaScript" + "<br>";
+
+    let text = document.createTextNode(" By Rahul Dhankhar");
+    heading.appendChild(text);
+
+    document.body.appendChild(heading);
+</script>
+
+</body>
+</html>
