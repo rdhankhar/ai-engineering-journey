@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Access Divs</title>
+    <style>
+        .box {
+            height: 100px;
+            width: 100px;
+            border: 2px solid black;
+            margin: 10px;
+            display: inline-block;
+            text-align: center;
+            line-height: 100px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="box">Box 1</div>
+    <div class="box">Box 2</div>
+    <div class="box">Box 3</div>
+
+    <script>
+        let boxes = document.querySelectorAll(".box");
+
+        boxes[0].style.backgroundColor = "red";
+        boxes[1].style.backgroundColor = "green";
+        boxes[2].style.backgroundColor = "blue";
+
+        boxes[0].style.color = "white";
+        boxes[1].style.color = "white";
+        boxes[2].style.color = "white";
+    </script>
+
+</body>
+</html>
