@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>getAttribute</title>
+</head>
+<body>
+
+    <h1 id="heading" class="title">Hello JavaScript</h1>
+
+    <button onclick="getAttr()">Get Attribute</button>
+
+    <script>
+        function getAttr() {
+            let element = document.getElementById("heading");
+
+            let value = element.getAttribute("class");
+
+            alert(value);
+        }
+    </script>
+
+</body>
+</html>
