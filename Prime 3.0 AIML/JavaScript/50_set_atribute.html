@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>setAttribute</title>
+</head>
+<body>
+
+    <h1 id="heading">Hello JavaScript</h1>
+
+    <button onclick="setAttr()">Set Attribute</button>
+
+    <script>
+        function setAttr() {
+            let element = document.getElementById("heading");
+
+            element.setAttribute("class", "title");
+
+            element.setAttribute("title", "Welcome");
+
+            alert("Attribute Changed Successfully");
+        }
+    </script>
+
+</body>
+</html>
