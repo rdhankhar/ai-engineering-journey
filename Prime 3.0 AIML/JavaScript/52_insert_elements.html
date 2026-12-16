@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>DOM Insert Elements</title>
+        <style>
+        div {
+            padding: 15px;
+            margin: 10px;
+            border: 2px solid black;
+        }
+        </style>
+    </head>
+    <body>
+        <h2>DOM Manipulation</h2>
+        <div id="box">
+            Original Element
+        </div>
+        <script>
+
+        let node = document.getElementById("box");
+
+        let el1 = document.createElement("div");
+        el1.innerText = "Append Element";
+
+        let el2 = document.createElement("div");
+        el2.innerText = "Prepend Element";
+
+        let el3 = document.createElement("div");
+        el3.innerText = "Before Element";
+
+        let el4 = document.createElement("div");
+        el4.innerText = "After Element";
+
+        node.append(el1);
+
+        node.prepend(el2);
+
+        node.before(el3);
+
+        node.after(el4);
+        </script>
+    </body>
+</html>
+```
